@@ -1,0 +1,4 @@
+
+Hello from data.txt!
+You are reading this file from Node.js!
+My name is Vivian. My major is BIS and i have 1 more semester to go before finish everything!! yayyyyy!!!
